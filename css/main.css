@@ -1,0 +1,408 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary: #ff3700;
+}
+
+body{
+    background: #000000;  
+    font-family: 'Poppins', sans-serif;
+}
+
+header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 100px;
+    z-index: 10;
+}
+
+.logo{
+    font-size: 40px;
+    color: #ffffff;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+.nav li{
+    list-style: none;
+    margin: 2px 9px;
+}
+
+.nav{
+    display: flex;
+}
+
+.nav li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.nav li  a b{
+    color: #48ff00;
+    font-weight: 600;
+    text-decoration:rgb(190, 21, 21);
+
+
+}
+
+.nav li:hover a {
+    color: var(--primary);
+}
+
+.search{
+    position: relative;
+    width: 300px;
+    height: 40px;
+}
+
+.search input{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    color: #ffffff;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    outline: none;
+    border-radius: 4px;
+    padding: 0px 10px 0 45px !important;
+    backdrop-filter: blur(10px);
+}
+
+.search input::placeholder{
+    color: #ffffff;
+}
+
+.search i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 10px;
+    padding-right: 10px;
+    color: #ffffff;
+    border-right: 1px solid #ffffff;
+}
+
+.banner {
+    position:absolute;
+    width: 100%;
+    min-height: 100vh;
+    padding: 0 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: url('../images/movies/bg-little-mermaid.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+.banner::before{
+    position: absolute;
+    content: '';
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.content{
+    position: relative;
+    max-width: 550px;
+    display: none;
+    visibility: hidden;
+    transform: scale(0);
+    transition: 0.5s;
+}
+
+
+.content.active{
+    display: block;
+    visibility: visible;
+    transform: scale(1);
+    transition: 0.5s;
+}
+.movie-title{
+    max-width: 250px;
+}
+.banner .content h4 {
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.banner .content h4 span{
+    padding: 0 10px;
+    border-right: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.banner .content h4 span:first-child{
+    padding: 0;
+}
+.banner .content h4 span:last-child{
+    border-right: none;
+}
+
+.banner .content h4 span i{
+    background: var(--primary);
+    color: #ffffff;
+    padding: 0 8px;
+    display: inline-flex;
+    border-radius: 2px;
+}
+
+.banner .content p{
+    font-size: 1em;
+    font-weight: 300;
+    line-height: 1.5em;
+    color: #ffffff;
+    margin: 10px 0 20px;
+}
+
+.banner .content .button a {
+    position: relative;
+    display: inline-block;
+    margin-right: 10px;
+    background: var(--primary);
+    color: #ffffff;
+    padding: 6px 20px;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.banner .Nkosie-watch a {
+    position: relative;
+    display: inline-block;
+    margin-right: 10px;
+    background: var(--primary);
+    color: #ffffff;
+    padding: 6px 20px;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.banner .content .button a:nth-child(2),
+.banner .Nkosie-watch a:nth-child(2){
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+.banner .content .button a:hover:nth-child(2),
+.banner .Nkosie-watch a:hover:nth-child(2){
+      background:var(--primary)
+}
+
+    
+
+
+
+
+.play{
+    position: absolute;
+    left: 100px;
+    bottom: 50px;
+    z-index: 1;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    font-size: 1.2em;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.play i{
+    margin-right: 10px;
+    font-size: 3em;
+}
+
+.play:hover{
+    color: var(--primary);
+}
+
+.sci{
+    position: absolute;
+    right: 100px;
+    bottom: 50px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    z-index: 1;
+}
+
+.sci a{
+    color: #ffffff;
+    font-size: 25px;
+    transition: color 0.3s;
+}
+
+.sci a:hover{
+    color: var(--primary);
+}
+
+.banner .carousel-box{
+    position: relative;
+    min-width: 950px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.2);
+    box-shadow: 20px 20px 50px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border-radius: 10px; 
+
+}
+.carousel{
+    position: relative;
+    height: 550px;
+    perspective: 1500px;
+}
+
+.carousel .carousel-item{
+    width: 250px;
+    cursor: pointer;
+
+}
+
+.carousel .carousel-item img{
+    max-width: 235px;
+    border-radius: 10px;
+    transform: translateX(8px) translateY(-100px);
+    object-fit: cover;
+    object-position: center;
+}
+.play{
+    position: absolute;
+    bottom: 50px;
+    left: 100px;
+    display: inline-flex;
+    justify-content: flex-start;
+    align-items: center;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-size: 1.2em;
+    cursor: pointer !important;
+    transition: 0.3s;
+
+}
+.play i{
+    margin-right: 10px;
+    font-size: 40px;
+    line-height: 1;
+    cursor: pointer !important;
+}
+.play:hover{
+    color: var(--primary);
+}
+
+.trailer{
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(20px);
+    visibility: hidden;
+    opacity: 0;
+}
+.trailer video{
+    max-width: 900px;
+    max-height: 80vh;
+    outline: none;
+}
+.trailer.active{
+    visibility: visible;
+    opacity: 1;
+}
+
+.close{
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    cursor: pointer;
+    filter: invert(1);
+    max-width: 30px;
+    
+}
+.Nkosie-cypr3x{
+    position: absolute;
+    inset: 120px 100px 100px;
+    z-index: 1;
+    display: none;
+    flex-wrap: wrap;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    overflow-y: auto;
+}
+.Cypr3x{
+    flex: 0 1 270px;
+    max-width: 100%;
+    text-align: center;
+}
+.Cypr3x img{
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.Cypr3x img:hover{
+    position: relative;
+    z-index: 2;
+    transform: scale(1.08);
+}
+.banner.Nkosie-active .Nkosie-cypr3x{
+    display: flex;
+}
+.Nkosie-watch{
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    z-index: 2;
+    display: none;
+    transform: translateX(-50%);
+}
+.banner.Nkosie-active .Nkosie-watch{
+    display: flex;
+}
+
+.banner.Nkosie-active > .content,
+.banner.Nkosie-active > .carousel-box,
+.banner.Nkosie-active > .play,
+.banner.Nkosie-active > .sci{
+    display: none;
+}
